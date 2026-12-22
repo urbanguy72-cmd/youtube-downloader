@@ -8,6 +8,7 @@ Una aplicación sencilla para Windows con la que puedes guardar vídeos y músic
 
 Descarga y ejecuta `YouTubeDownloader-Setup.exe`.
 
+- **Gratis, sin anuncios y sin registro**
 - Vídeo en 1080p, 720p o máxima calidad (4K, etc.), o audio en MP3
 - Descarga una lista completa o elige solo los vídeos que quieras
 - Las nuevas versiones se instalan desde la propia aplicación
