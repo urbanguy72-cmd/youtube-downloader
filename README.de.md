@@ -8,6 +8,7 @@ Eine einfache Windows-App zum Speichern von Videos und Musik von YouTube. Entwic
 
 Lade `YouTubeDownloader-Setup.exe` herunter und starte die Datei.
 
+- **Kostenlos, ohne Werbung und ohne Anmeldung**
 - Videos in 1080p, 720p oder bester Qualität (4K usw.), Musik als MP3
 - Ganze Playlists herunterladen oder nur einzelne Videos auswählen
 - Neue Versionen direkt in der App installieren
