@@ -8,6 +8,7 @@ A simple Windows app for saving YouTube videos and music. Made by urbanguy
 
 Download and run `YouTubeDownloader-Setup.exe`.
 
+- **Free, with no ads and no sign-up**
 - Video in 1080p, 720p or best quality (4K etc.), or audio as MP3
 - Download a whole playlist or pick only the videos you want
 - Get new versions from inside the app
